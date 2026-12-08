@@ -251,6 +251,8 @@ def main():
     ap.add_argument("--seeds", nargs="*", type=int, default=None)
     ap.add_argument("--keep_duplicate_seeds", action="store_true",
                     help="Keep every finished run of a seed (same config, so replicates), keyed seed_runid")
+    ap.add_argument("--first_per_seed", action="store_true",
+                    help="Keep only the earliest finished run of each seed (for exact re-runs of a job)")
     ap.add_argument("--n_ckpt", type=int, default=25)
     ap.add_argument("--n_self", type=int, default=8, help="Self-play games per set (stage 1)")
     ap.add_argument("--n_bank", type=int, default=4, help="Games of the peak checkpoint in the state bank")
@@ -286,9 +288,12 @@ def main():
 
     jobs, curves = [], {}
     seeds_seen = set()
-    for run in sorted(runs, key=lambda r: r.config["seed"]):
+    for run in sorted(runs, key=lambda r: (r.config["seed"], r.created_at)):
         seed = run.config["seed"]
         if seed in seeds_seen:
+            if args.first_per_seed:
+                print(f"{args.exp} s{seed}: skipping later duplicate {run.id}", flush=True)
+                continue
             if not args.keep_duplicate_seeds:
                 raise SystemExit(f"two finished runs with seed {seed}; tag the unwanted one 'unused' "
                                  "or pass --keep_duplicate_seeds")
