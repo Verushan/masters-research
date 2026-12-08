@@ -1,0 +1,1148 @@
+{
+ "unident_s_cx": {
+  "arms": {
+   "bench_sp-cx-lr": {
+    "label": "hand-shaped",
+    "runs": {
+     "1": {
+      "class": "not converged",
+      "peak": 13.75,
+      "final": 2.9166666666666665,
+      "at_peak": {
+       "big_per_game": 0.020833333333333332,
+       "onion_per_game": 0.3333333333333333,
+       "big_share": 0.02702702702702703
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      }
+     },
+     "2": {
+      "class": "stable",
+      "peak": 342.5,
+      "final": 282.9166666666667,
+      "at_peak": {
+       "big_per_game": 4.645833333333333,
+       "onion_per_game": 0.0,
+       "big_share": 0.9291666666666667
+      },
+      "at_end": {
+       "big_per_game": 4.645833333333333,
+       "onion_per_game": 0.0,
+       "big_share": 0.9291666666666667
+      }
+     },
+     "3": {
+      "class": "stable",
+      "peak": 260.0,
+      "final": 253.33333333333334,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.78125,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.666666666666666,
+       "big_share": 0.0
+      }
+     },
+     "4": {
+      "class": "collapsed",
+      "peak": 127.5,
+      "final": 3.3333333333333335,
+      "at_peak": {
+       "big_per_game": 2.1666666666666665,
+       "onion_per_game": 0.0,
+       "big_share": 0.9122807017543859
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.08333333333333333,
+       "big_share": 0.0
+      }
+     },
+     "5": {
+      "class": "stable",
+      "peak": 217.5,
+      "final": 185.83333333333334,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 9.875,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 9.0,
+       "big_share": 0.0
+      }
+     },
+     "6": {
+      "class": "stable",
+      "peak": 225.0,
+      "final": 217.5,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 11.625,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 10.958333333333334,
+       "big_share": 0.0
+      }
+     }
+    },
+    "summary": {
+     "converged": 5,
+     "n": 6,
+     "peak": 197.70833333333334,
+     "final": 157.6388888888889,
+     "big_per_game@at_peak": 1.3625,
+     "big_per_game@at_end": 0.9291666666666666,
+     "onion_per_game@at_peak": 6.85625,
+     "onion_per_game@at_end": 6.541666666666667,
+     "big_share@at_peak": 0.3682894736842105,
+     "big_share@at_end": 0.18583333333333335
+    }
+   },
+   "bench_morl_ann-cx-lr": {
+    "label": "MORL (all terms)",
+    "runs": {
+     "1": {
+      "class": "stable",
+      "peak": 260.0,
+      "final": 250.0,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 13.0,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.541666666666666,
+       "big_share": 0.0
+      }
+     },
+     "2": {
+      "class": "stable",
+      "peak": 345.0,
+      "final": 311.6666666666667,
+      "at_peak": {
+       "big_per_game": 5.34375,
+       "onion_per_game": 0.0,
+       "big_share": 0.9941860465116279
+      },
+      "at_end": {
+       "big_per_game": 5.229166666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.996031746031746
+      }
+     },
+     "3": {
+      "class": "declined",
+      "peak": 180.0,
+      "final": 89.16666666666667,
+      "at_peak": {
+       "big_per_game": 3.6458333333333335,
+       "onion_per_game": 0.0,
+       "big_share": 0.9776536312849162
+      },
+      "at_end": {
+       "big_per_game": 1.4166666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.9714285714285714
+      }
+     },
+     "4": {
+      "class": "collapsed",
+      "peak": 158.75,
+      "final": 34.583333333333336,
+      "at_peak": {
+       "big_per_game": 2.5833333333333335,
+       "onion_per_game": 0.0,
+       "big_share": 0.7167630057803468
+      },
+      "at_end": {
+       "big_per_game": 0.5416666666666666,
+       "onion_per_game": 0.0,
+       "big_share": 0.48148148148148145
+      }
+     },
+     "5": {
+      "class": "stable",
+      "peak": 540.0,
+      "final": 500.0,
+      "at_peak": {
+       "big_per_game": 8.46875,
+       "onion_per_game": 0.0,
+       "big_share": 0.9963235294117647
+      },
+      "at_end": {
+       "big_per_game": 8.3125,
+       "onion_per_game": 0.0,
+       "big_share": 0.9975
+      }
+     },
+     "6": {
+      "class": "stable",
+      "peak": 427.5,
+      "final": 456.6666666666667,
+      "at_peak": {
+       "big_per_game": 7.541666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.9836956521739131
+      },
+      "at_end": {
+       "big_per_game": 7.541666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.9836956521739131
+      }
+     }
+    },
+    "summary": {
+     "converged": 6,
+     "n": 6,
+     "peak": 318.5416666666667,
+     "final": 273.6805555555556,
+     "big_per_game@at_peak": 4.597222222222222,
+     "big_per_game@at_end": 3.840277777777778,
+     "onion_per_game@at_peak": 2.1666666666666665,
+     "onion_per_game@at_end": 2.0902777777777777,
+     "big_share@at_peak": 0.7781036441937615,
+     "big_share@at_end": 0.7383562418526187
+    }
+   },
+   "bench_morl_ann-cx-lr-norq": {
+    "label": "MORL without recipe_quality",
+    "runs": {
+     "1": {
+      "class": "collapsed",
+      "peak": 111.25,
+      "final": 4.583333333333333,
+      "at_peak": {
+       "big_per_game": 2.125,
+       "onion_per_game": 0.020833333333333332,
+       "big_share": 0.7132867132867133
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.020833333333333332,
+       "big_share": 0.0
+      }
+     },
+     "2": {
+      "class": "stable",
+      "peak": 480.0,
+      "final": 465.0,
+      "at_peak": {
+       "big_per_game": 7.96875,
+       "onion_per_game": 0.0,
+       "big_share": 0.99609375
+      },
+      "at_end": {
+       "big_per_game": 7.645833333333333,
+       "onion_per_game": 0.0,
+       "big_share": 0.9786666666666667
+      }
+     },
+     "3": {
+      "class": "stable",
+      "peak": 260.0,
+      "final": 255.0,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.96875,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.770833333333334,
+       "big_share": 0.0
+      }
+     },
+     "4": {
+      "class": "not converged",
+      "peak": 8.75,
+      "final": 0.4166666666666667,
+      "at_peak": {
+       "big_per_game": 0.041666666666666664,
+       "onion_per_game": 0.2916666666666667,
+       "big_share": 0.0625
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.020833333333333332,
+       "big_share": 0.0
+      }
+     },
+     "5": {
+      "class": "stable",
+      "peak": 252.5,
+      "final": 254.16666666666666,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.8125,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.75,
+       "big_share": 0.0
+      }
+     },
+     "6": {
+      "class": "stable",
+      "peak": 260.0,
+      "final": 257.5,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.791666666666666,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.791666666666666,
+       "big_share": 0.0
+      }
+     }
+    },
+    "summary": {
+     "converged": 5,
+     "n": 6,
+     "peak": 228.75,
+     "final": 206.1111111111111,
+     "big_per_game@at_peak": 2.01875,
+     "big_per_game@at_end": 1.5291666666666666,
+     "onion_per_game@at_peak": 7.71875,
+     "onion_per_game@at_end": 7.666666666666667,
+     "big_share@at_peak": 0.34187609265734265,
+     "big_share@at_end": 0.19573333333333334
+    }
+   },
+   "bench_morl_ann-cx-lr-nocoord": {
+    "label": "MORL without coordination",
+    "runs": {
+     "1": {
+      "class": "stable",
+      "peak": 260.0,
+      "final": 250.0,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 13.0,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.541666666666666,
+       "big_share": 0.0
+      }
+     },
+     "2": {
+      "class": "stable",
+      "peak": 345.0,
+      "final": 311.6666666666667,
+      "at_peak": {
+       "big_per_game": 5.34375,
+       "onion_per_game": 0.0,
+       "big_share": 0.9941860465116279
+      },
+      "at_end": {
+       "big_per_game": 5.229166666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.996031746031746
+      }
+     },
+     "3": {
+      "class": "declined",
+      "peak": 180.0,
+      "final": 89.16666666666667,
+      "at_peak": {
+       "big_per_game": 3.6458333333333335,
+       "onion_per_game": 0.0,
+       "big_share": 0.9776536312849162
+      },
+      "at_end": {
+       "big_per_game": 1.4166666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.9714285714285714
+      }
+     },
+     "4": {
+      "class": "collapsed",
+      "peak": 158.75,
+      "final": 34.583333333333336,
+      "at_peak": {
+       "big_per_game": 2.5833333333333335,
+       "onion_per_game": 0.0,
+       "big_share": 0.7167630057803468
+      },
+      "at_end": {
+       "big_per_game": 0.5416666666666666,
+       "onion_per_game": 0.0,
+       "big_share": 0.48148148148148145
+      }
+     },
+     "5": {
+      "class": "stable",
+      "peak": 540.0,
+      "final": 500.0,
+      "at_peak": {
+       "big_per_game": 8.46875,
+       "onion_per_game": 0.0,
+       "big_share": 0.9963235294117647
+      },
+      "at_end": {
+       "big_per_game": 8.3125,
+       "onion_per_game": 0.0,
+       "big_share": 0.9975
+      }
+     },
+     "6": {
+      "class": "stable",
+      "peak": 427.5,
+      "final": 456.6666666666667,
+      "at_peak": {
+       "big_per_game": 7.541666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.9836956521739131
+      },
+      "at_end": {
+       "big_per_game": 7.541666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.9836956521739131
+      }
+     }
+    },
+    "summary": {
+     "converged": 6,
+     "n": 6,
+     "peak": 318.5416666666667,
+     "final": 273.6805555555556,
+     "big_per_game@at_peak": 4.597222222222222,
+     "big_per_game@at_end": 3.840277777777778,
+     "onion_per_game@at_peak": 2.1666666666666665,
+     "onion_per_game@at_end": 2.0902777777777777,
+     "big_share@at_peak": 0.7781036441937615,
+     "big_share@at_end": 0.7383562418526187
+    }
+   },
+   "bench_morl_ann-cx-lr-noprep": {
+    "label": "MORL without ingredient_prep",
+    "runs": {
+     "1": {
+      "class": "stable",
+      "peak": 287.5,
+      "final": 282.5,
+      "at_peak": {
+       "big_per_game": 5.03125,
+       "onion_per_game": 0.0,
+       "big_share": 0.9415204678362573
+      },
+      "at_end": {
+       "big_per_game": 4.75,
+       "onion_per_game": 0.0,
+       "big_share": 0.957983193277311
+      }
+     },
+     "2": {
+      "class": "not converged",
+      "peak": 6.25,
+      "final": 0.4166666666666667,
+      "at_peak": {
+       "big_per_game": 0.0625,
+       "onion_per_game": 0.020833333333333332,
+       "big_share": 0.05660377358490566
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      }
+     },
+     "3": {
+      "class": "stable",
+      "peak": 260.0,
+      "final": 260.0,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 13.0,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.979166666666666,
+       "big_share": 0.0
+      }
+     },
+     "4": {
+      "class": "stable",
+      "peak": 260.0,
+      "final": 250.83333333333334,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.75,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 12.520833333333334,
+       "big_share": 0.0
+      }
+     },
+     "5": {
+      "class": "stable",
+      "peak": 197.5,
+      "final": 219.16666666666666,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 11.229166666666666,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 11.229166666666666,
+       "big_share": 0.0
+      }
+     },
+     "6": {
+      "class": "stable",
+      "peak": 352.5,
+      "final": 290.8333333333333,
+      "at_peak": {
+       "big_per_game": 5.75,
+       "onion_per_game": 0.0,
+       "big_share": 0.9963898916967509
+      },
+      "at_end": {
+       "big_per_game": 4.604166666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.9822222222222222
+      }
+     }
+    },
+    "summary": {
+     "converged": 5,
+     "n": 6,
+     "peak": 227.29166666666666,
+     "final": 217.29166666666666,
+     "big_per_game@at_peak": 2.15625,
+     "big_per_game@at_end": 1.8708333333333336,
+     "onion_per_game@at_peak": 7.395833333333333,
+     "onion_per_game@at_end": 7.345833333333333,
+     "big_share@at_peak": 0.38758207190660166,
+     "big_share@at_end": 0.38804108309990665
+    }
+   }
+  },
+  "tests": {
+   "bench_sp-cx-lr vs bench_morl_ann-cx-lr: big_share@peak": {
+    "diff": -0.40981417050955105,
+    "p": 0.12121212121212122
+   },
+   "bench_sp-cx-lr vs bench_morl_ann-cx-lr: big_per_game@peak": {
+    "diff": -3.2347222222222225,
+    "p": 0.08441558441558442
+   },
+   "bench_morl_ann-cx-lr-norq vs bench_morl_ann-cx-lr: big_share@peak": {
+    "diff": -0.4362275515364189,
+    "p": 0.12121212121212122
+   },
+   "bench_morl_ann-cx-lr-norq vs bench_morl_ann-cx-lr: big_per_game@peak": {
+    "diff": -2.5784722222222225,
+    "p": 0.21645021645021645
+   },
+   "bench_morl_ann-cx-lr-nocoord vs bench_morl_ann-cx-lr: big_share@peak": {
+    "diff": 0.0,
+    "p": 1.0
+   },
+   "bench_morl_ann-cx-lr-nocoord vs bench_morl_ann-cx-lr: big_per_game@peak": {
+    "diff": 0.0,
+    "p": 1.0
+   },
+   "bench_morl_ann-cx-lr-noprep vs bench_morl_ann-cx-lr: big_share@peak": {
+    "diff": -0.3905215722871599,
+    "p": 0.15584415584415584
+   },
+   "bench_morl_ann-cx-lr-noprep vs bench_morl_ann-cx-lr: big_per_game@peak": {
+    "diff": -2.4409722222222223,
+    "p": 0.21428571428571427
+   }
+  }
+ },
+ "pantry_cx": {
+  "arms": {
+   "bench_sp-cx-lr": {
+    "label": "hand-shaped",
+    "runs": {
+     "1": {
+      "class": "declined",
+      "peak": 255.0,
+      "final": 95.0,
+      "at_peak": {
+       "big_per_game": 4.458333333333333,
+       "onion_per_game": 0.0,
+       "big_share": 1.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 4.625,
+       "big_share": 0.0
+      }
+     },
+     "2": {
+      "class": "stable",
+      "peak": 395.0,
+      "final": 366.6666666666667,
+      "at_peak": {
+       "big_per_game": 6.09375,
+       "onion_per_game": 0.0,
+       "big_share": 0.9848484848484849
+      },
+      "at_end": {
+       "big_per_game": 6.020833333333333,
+       "onion_per_game": 0.0,
+       "big_share": 0.9897260273972602
+      }
+     },
+     "3": {
+      "class": "stable",
+      "peak": 412.5,
+      "final": 385.0,
+      "at_peak": {
+       "big_per_game": 6.21875,
+       "onion_per_game": 0.0,
+       "big_share": 0.995
+      },
+      "at_end": {
+       "big_per_game": 6.3125,
+       "onion_per_game": 0.0,
+       "big_share": 0.9967105263157895
+      }
+     },
+     "4": {
+      "class": "not converged",
+      "peak": 36.25,
+      "final": 0.4166666666666667,
+      "at_peak": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      }
+     },
+     "5": {
+      "class": "stable",
+      "peak": 210.0,
+      "final": 276.6666666666667,
+      "at_peak": {
+       "big_per_game": 4.770833333333333,
+       "onion_per_game": 0.0,
+       "big_share": 0.9870689655172413
+      },
+      "at_end": {
+       "big_per_game": 3.75,
+       "onion_per_game": 0.0,
+       "big_share": 0.75
+      }
+     },
+     "6": {
+      "class": "declined",
+      "peak": 335.0,
+      "final": 244.16666666666666,
+      "at_peak": {
+       "big_per_game": 4.833333333333333,
+       "onion_per_game": 0.0,
+       "big_share": 0.9707112970711297
+      },
+      "at_end": {
+       "big_per_game": 3.7291666666666665,
+       "onion_per_game": 0.0,
+       "big_share": 0.9421052631578948
+      }
+     }
+    },
+    "summary": {
+     "converged": 5,
+     "n": 6,
+     "peak": 273.9583333333333,
+     "final": 227.98611111111111,
+     "big_per_game@at_peak": 5.2749999999999995,
+     "big_per_game@at_end": 3.9625,
+     "onion_per_game@at_peak": 0.0,
+     "onion_per_game@at_end": 0.925,
+     "big_share@at_peak": 0.9875257494873713,
+     "big_share@at_end": 0.735708363374189
+    }
+   },
+   "bench_morl_ann-cx-lr": {
+    "label": "MORL (all terms)",
+    "runs": {
+     "1": {
+      "class": "collapsed",
+      "peak": 162.5,
+      "final": 0.0,
+      "at_peak": {
+       "big_per_game": 3.3541666666666665,
+       "onion_per_game": 0.0,
+       "big_share": 0.9698795180722891
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": null
+      }
+     },
+     "2": {
+      "class": "stable",
+      "peak": 317.5,
+      "final": 295.0,
+      "at_peak": {
+       "big_per_game": 5.0625,
+       "onion_per_game": 0.0,
+       "big_share": 0.9818181818181818
+      },
+      "at_end": {
+       "big_per_game": 4.9375,
+       "onion_per_game": 0.0,
+       "big_share": 0.983402489626556
+      }
+     },
+     "3": {
+      "class": "collapsed",
+      "peak": 137.5,
+      "final": 0.4166666666666667,
+      "at_peak": {
+       "big_per_game": 2.2291666666666665,
+       "onion_per_game": 0.0,
+       "big_share": 0.9224137931034483
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      }
+     },
+     "4": {
+      "class": "stable",
+      "peak": 325.0,
+      "final": 313.3333333333333,
+      "at_peak": {
+       "big_per_game": 5.208333333333333,
+       "onion_per_game": 0.0,
+       "big_share": 0.9191176470588235
+      },
+      "at_end": {
+       "big_per_game": 5.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.898876404494382
+      }
+     },
+     "5": {
+      "class": "stable",
+      "peak": 262.5,
+      "final": 272.5,
+      "at_peak": {
+       "big_per_game": 4.5625,
+       "onion_per_game": 0.0,
+       "big_share": 0.9864864864864865
+      },
+      "at_end": {
+       "big_per_game": 4.5,
+       "onion_per_game": 0.0,
+       "big_share": 1.0
+      }
+     },
+     "6": {
+      "class": "collapsed",
+      "peak": 67.5,
+      "final": 0.0,
+      "at_peak": {
+       "big_per_game": 0.5625,
+       "onion_per_game": 0.0,
+       "big_share": 0.46551724137931033
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": null
+      }
+     }
+    },
+    "summary": {
+     "converged": 6,
+     "n": 6,
+     "peak": 212.08333333333334,
+     "final": 146.875,
+     "big_per_game@at_peak": 3.4965277777777772,
+     "big_per_game@at_end": 2.40625,
+     "onion_per_game@at_peak": 0.0,
+     "onion_per_game@at_end": 0.0,
+     "big_share@at_peak": 0.8742054779864232,
+     "big_share@at_end": 0.7205697235302345
+    }
+   },
+   "bench_morl_ann-cx-lr-norq": {
+    "label": "MORL without recipe_quality",
+    "runs": {
+     "1": {
+      "class": "stable",
+      "peak": 375.0,
+      "final": 360.0,
+      "at_peak": {
+       "big_per_game": 6.15625,
+       "onion_per_game": 0.0,
+       "big_share": 1.0
+      },
+      "at_end": {
+       "big_per_game": 5.895833333333333,
+       "onion_per_game": 0.0,
+       "big_share": 1.0
+      }
+     },
+     "2": {
+      "class": "stable",
+      "peak": 331.25,
+      "final": 336.25,
+      "at_peak": {
+       "big_per_game": 5.729166666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.985663082437276
+      },
+      "at_end": {
+       "big_per_game": 5.729166666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.985663082437276
+      }
+     },
+     "3": {
+      "class": "collapsed",
+      "peak": 215.0,
+      "final": 0.0,
+      "at_peak": {
+       "big_per_game": 3.2916666666666665,
+       "onion_per_game": 0.0,
+       "big_share": 0.9028571428571428
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": null
+      }
+     },
+     "4": {
+      "class": "collapsed",
+      "peak": 151.25,
+      "final": 0.4166666666666667,
+      "at_peak": {
+       "big_per_game": 2.2083333333333335,
+       "onion_per_game": 0.0,
+       "big_share": 0.7412587412587412
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      }
+     },
+     "5": {
+      "class": "stable",
+      "peak": 215.0,
+      "final": 270.8333333333333,
+      "at_peak": {
+       "big_per_game": 3.9375,
+       "onion_per_game": 0.0,
+       "big_share": 0.8325991189427313
+      },
+      "at_end": {
+       "big_per_game": 4.416666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.9636363636363636
+      }
+     },
+     "6": {
+      "class": "stable",
+      "peak": 332.5,
+      "final": 295.8333333333333,
+      "at_peak": {
+       "big_per_game": 4.3125,
+       "onion_per_game": 0.0,
+       "big_share": 0.8070175438596491
+      },
+      "at_end": {
+       "big_per_game": 3.9375,
+       "onion_per_game": 0.0,
+       "big_share": 0.7745901639344263
+      }
+     }
+    },
+    "summary": {
+     "converged": 6,
+     "n": 6,
+     "peak": 270.0,
+     "final": 210.55555555555554,
+     "big_per_game@at_peak": 4.272569444444445,
+     "big_per_game@at_end": 3.329861111111111,
+     "onion_per_game@at_peak": 0.0,
+     "onion_per_game@at_end": 0.0,
+     "big_share@at_peak": 0.8782326048925899,
+     "big_share@at_end": 0.7447779220016131
+    }
+   },
+   "bench_morl_ann-cx-lr-nocoord": {
+    "label": "MORL without coordination",
+    "runs": {
+     "1": {
+      "class": "declined",
+      "peak": 360.0,
+      "final": 94.16666666666667,
+      "at_peak": {
+       "big_per_game": 5.0625,
+       "onion_per_game": 0.0,
+       "big_share": 0.9918367346938776
+      },
+      "at_end": {
+       "big_per_game": 1.6041666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.9871794871794872
+      }
+     },
+     "2": {
+      "class": "collapsed",
+      "peak": 285.0,
+      "final": 9.166666666666666,
+      "at_peak": {
+       "big_per_game": 4.604166666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.973568281938326
+      },
+      "at_end": {
+       "big_per_game": 0.125,
+       "onion_per_game": 0.0,
+       "big_share": 0.75
+      }
+     },
+     "3": {
+      "class": "collapsed",
+      "peak": 277.5,
+      "final": 0.4166666666666667,
+      "at_peak": {
+       "big_per_game": 4.520833333333333,
+       "onion_per_game": 0.0,
+       "big_share": 0.9908675799086758
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      }
+     },
+     "4": {
+      "class": "collapsed",
+      "peak": 127.5,
+      "final": 0.8333333333333334,
+      "at_peak": {
+       "big_per_game": 1.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.5333333333333333
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      }
+     },
+     "5": {
+      "class": "collapsed",
+      "peak": 300.0,
+      "final": 0.0,
+      "at_peak": {
+       "big_per_game": 4.4375,
+       "onion_per_game": 0.0,
+       "big_share": 0.9726027397260274
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      }
+     },
+     "6": {
+      "class": "stable",
+      "peak": 337.5,
+      "final": 345.0,
+      "at_peak": {
+       "big_per_game": 6.09375,
+       "onion_per_game": 0.0,
+       "big_share": 1.0
+      },
+      "at_end": {
+       "big_per_game": 5.9375,
+       "onion_per_game": 0.0,
+       "big_share": 1.0
+      }
+     }
+    },
+    "summary": {
+     "converged": 6,
+     "n": 6,
+     "peak": 281.25,
+     "final": 74.93055555555556,
+     "big_per_game@at_peak": 4.286458333333333,
+     "big_per_game@at_end": 1.277777777777778,
+     "onion_per_game@at_peak": 0.0,
+     "onion_per_game@at_end": 0.0,
+     "big_share@at_peak": 0.91036811160004,
+     "big_share@at_end": 0.4561965811965812
+    }
+   },
+   "bench_morl_ann-cx-lr-noprep": {
+    "label": "MORL without ingredient_prep",
+    "runs": {
+     "1": {
+      "class": "stable",
+      "peak": 272.5,
+      "final": 265.0,
+      "at_peak": {
+       "big_per_game": 4.28125,
+       "onion_per_game": 0.0,
+       "big_share": 0.9072847682119205
+      },
+      "at_end": {
+       "big_per_game": 4.208333333333333,
+       "onion_per_game": 0.0,
+       "big_share": 0.9351851851851852
+      }
+     },
+     "2": {
+      "class": "stable",
+      "peak": 352.5,
+      "final": 349.1666666666667,
+      "at_peak": {
+       "big_per_game": 5.916666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 1.0
+      },
+      "at_end": {
+       "big_per_game": 5.75,
+       "onion_per_game": 0.0,
+       "big_share": 0.9928057553956835
+      }
+     },
+     "3": {
+      "class": "collapsed",
+      "peak": 202.5,
+      "final": 0.0,
+      "at_peak": {
+       "big_per_game": 3.5208333333333335,
+       "onion_per_game": 0.0,
+       "big_share": 0.9602272727272727
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": null
+      }
+     },
+     "4": {
+      "class": "collapsed",
+      "peak": 145.0,
+      "final": 0.4166666666666667,
+      "at_peak": {
+       "big_per_game": 2.125,
+       "onion_per_game": 0.0,
+       "big_share": 0.7285714285714285
+      },
+      "at_end": {
+       "big_per_game": 0.0,
+       "onion_per_game": 0.0,
+       "big_share": 0.0
+      }
+     },
+     "5": {
+      "class": "declined",
+      "peak": 262.5,
+      "final": 144.16666666666666,
+      "at_peak": {
+       "big_per_game": 3.0625,
+       "onion_per_game": 0.0,
+       "big_share": 0.9483870967741935
+      },
+      "at_end": {
+       "big_per_game": 1.2291666666666667,
+       "onion_per_game": 0.0,
+       "big_share": 0.41843971631205673
+      }
+     },
+     "6": {
+      "class": "declined",
+      "peak": 217.5,
+      "final": 117.5,
+      "at_peak": {
+       "big_per_game": 3.3541666666666665,
+       "onion_per_game": 0.0,
+       "big_share": 0.7594339622641509
+      },
+      "at_end": {
+       "big_per_game": 1.9583333333333333,
+       "onion_per_game": 0.0,
+       "big_share": 1.0
+      }
+     }
+    },
+    "summary": {
+     "converged": 6,
+     "n": 6,
+     "peak": 242.08333333333334,
+     "final": 146.04166666666666,
+     "big_per_game@at_peak": 3.7100694444444446,
+     "big_per_game@at_end": 2.190972222222222,
+     "onion_per_game@at_peak": 0.0,
+     "onion_per_game@at_end": 0.0,
+     "big_share@at_peak": 0.8839840880914943,
+     "big_share@at_end": 0.6692861313785851
+    }
+   }
+  },
+  "tests": {
+   "bench_sp-cx-lr vs bench_morl_ann-cx-lr: big_share@peak": {
+    "diff": 0.11332027150094803,
+    "p": 0.09523809523809523
+   },
+   "bench_sp-cx-lr vs bench_morl_ann-cx-lr: big_per_game@peak": {
+    "diff": 1.7784722222222222,
+    "p": 0.07575757575757576
+   },
+   "bench_morl_ann-cx-lr-norq vs bench_morl_ann-cx-lr: big_share@peak": {
+    "diff": 0.004027126906166689,
+    "p": 0.9696969696969697
+   },
+   "bench_morl_ann-cx-lr-norq vs bench_morl_ann-cx-lr: big_per_game@peak": {
+    "diff": 0.7760416666666674,
+    "p": 0.44372294372294374
+   },
+   "bench_morl_ann-cx-lr-nocoord vs bench_morl_ann-cx-lr: big_share@peak": {
+    "diff": 0.036162633613616824,
+    "p": 0.48484848484848486
+   },
+   "bench_morl_ann-cx-lr-nocoord vs bench_morl_ann-cx-lr: big_per_game@peak": {
+    "diff": 0.7899305555555558,
+    "p": 0.47835497835497837
+   },
+   "bench_morl_ann-cx-lr-noprep vs bench_morl_ann-cx-lr: big_share@peak": {
+    "diff": 0.009778610105071084,
+    "p": 0.9025974025974026
+   },
+   "bench_morl_ann-cx-lr-noprep vs bench_morl_ann-cx-lr: big_per_game@peak": {
+    "diff": 0.2135416666666674,
+    "p": 0.8246753246753247
+   }
+  }
+ }
+}

@@ -141,7 +141,12 @@ def main():
         tests = {}
         stage = lambda e: "s2" if e.startswith("fcp-S2") else "s1"  # noqa: E731
         for exp in table:
-            base = next((b for b in args.base if b in table and stage(b) == stage(exp)), None)
+            # The base an arm varies: the longest listed base its name extends (an ablation of
+            # bench_morl_ann-cx-lr is compared with it, not with bench_sp-cx-lr); else the first
+            # base of the same stage.
+            prefixed = [b for b in args.base if b in table and exp.startswith(b)]
+            base = max(prefixed, key=len) if prefixed else next(
+                (b for b in args.base if b in table and stage(b) == stage(exp)), None)
             if base is None or base == exp:
                 continue
             a, b = table[exp], table[base]

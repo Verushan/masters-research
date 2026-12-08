@@ -249,6 +249,8 @@ def main():
     ap.add_argument("--yml", default=None)
     ap.add_argument("--yml_every", type=int, default=1)
     ap.add_argument("--seeds", nargs="*", type=int, default=None)
+    ap.add_argument("--keep_duplicate_seeds", action="store_true",
+                    help="Keep every finished run of a seed (same config, so replicates), keyed seed_runid")
     ap.add_argument("--n_ckpt", type=int, default=25)
     ap.add_argument("--n_self", type=int, default=8, help="Self-play games per set (stage 1)")
     ap.add_argument("--n_bank", type=int, default=4, help="Games of the peak checkpoint in the state bank")
@@ -287,7 +289,10 @@ def main():
     for run in sorted(runs, key=lambda r: r.config["seed"]):
         seed = run.config["seed"]
         if seed in seeds_seen:
-            raise SystemExit(f"two finished runs with seed {seed}; tag the unwanted one 'unused'")
+            if not args.keep_duplicate_seeds:
+                raise SystemExit(f"two finished runs with seed {seed}; tag the unwanted one 'unused' "
+                                 "or pass --keep_duplicate_seeds")
+            seed = f"{seed}_{run.id}"
         seeds_seen.add(seed)
         ckpts = []
         for step, f in checkpoints(run, prefix, args.n_ckpt):
