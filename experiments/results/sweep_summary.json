@@ -124,6 +124,57 @@
     }
    }
   },
+  "bench_sp-cx-lr-ppo5fix": {
+   "label": "5 PPO epochs",
+   "n": 12,
+   "counts": {
+    "stable": 12
+   },
+   "converged": 12,
+   "failed": 0,
+   "collapsed": 0,
+   "failed_ci": [
+    0.0,
+    0.26464846939705117
+   ],
+   "mean_peak": 465.4166666666667,
+   "mean_final": 465.0694444444444,
+   "km_median": null,
+   "per_kitchen": {
+    "unident_s_cx": {
+     "n": 6,
+     "counts": {
+      "stable": 6
+     },
+     "converged": 6,
+     "failed": 0,
+     "collapsed": 0,
+     "failed_ci": [
+      0.0,
+      0.4592581264399005
+     ],
+     "mean_peak": 463.3333333333333,
+     "mean_final": 462.9166666666667,
+     "km_median": null
+    },
+    "pantry_cx": {
+     "n": 6,
+     "counts": {
+      "stable": 6
+     },
+     "converged": 6,
+     "failed": 0,
+     "collapsed": 0,
+     "failed_ci": [
+      0.0,
+      0.4592581264399005
+     ],
+     "mean_peak": 467.5,
+     "mean_final": 467.22222222222223,
+     "km_median": null
+    }
+   }
+  },
   "bench_sp-cx-lr-mb4": {
    "label": "4 minibatches",
    "n": 12,
@@ -485,6 +536,13 @@
    "logrank_p": 0.6174615135575846,
    "final_diff": -44.75694444444443,
    "final_p": 0.41947
+  },
+  "bench_sp-cx-lr-ppo5fix": {
+   "fisher_failed_p": 0.21739130434782605,
+   "fisher_converged_p": 0.4782608695652174,
+   "logrank_p": 0.06987657062538745,
+   "final_diff": 272.2569444444444,
+   "final_p": 0.0
   },
   "bench_sp-cx-lr-mb4": {
    "fisher_failed_p": 0.5900621118012422,
